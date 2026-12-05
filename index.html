@@ -16,9 +16,9 @@
   <meta property="og:title"
     content="Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs" />
   <meta name="description"
-    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made." />
+    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, how it was made, how its code works, and two Atari demos that did something similar." />
   <meta property="og:description"
-    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made." />
+    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, how it was made, how its code works, and two Atari demos that did something similar." />
   <meta property="og:image" content="https://marincomics.com/img/sota-header.webp" />
   <meta property="og:url" content="https://marincomics.com/sota/" />
   <meta property="og:type" content="article" />
@@ -27,7 +27,7 @@
   <meta name="twitter:title"
     content="Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs" />
   <meta name="twitter:description"
-    content="State of the Art, the Amiga demo with which Spaceballs won The Party in 1992: the demo scene by scene, its reception, and how it was made." />
+    content="State of the Art, the Amiga demo with which Spaceballs won The Party in 1992: the demo scene by scene, its reception, how it was made, and how its code works." />
   <meta name="twitter:image" content="https://marincomics.com/img/sota-header.webp" />
   <meta name="keywords" content="Commodore Amiga, demoscene, Spaceballs, State of the Art" />
   <meta name="author" content="Marin Balabanov" />
@@ -36,7 +36,7 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs",
-      "description": "State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made.",
+      "description": "State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, how it was made, how its code works, and two Atari demos that did something similar.",
       "image": "https://marincomics.com/img/sota-header.webp",
       "url": "https://marincomics.com/sota/",
       "datePublished": "2023-12-28T01:51:20+00:00",
@@ -114,7 +114,8 @@
             dancers, traced from video footage and drawn as vector shapes, made
             it look like a music video, and it changed what people thought a
             demo could be. Here is a close look at the demo, how it was
-            received, and how it was made.
+            received, how it was made and how its code works, followed by two
+            Atari demos that did something similar.
           </p>
           <p class="text-center">
             <span class="badge rounded-pill text-bg-secondary">January 2024</span>
@@ -292,10 +293,12 @@
           <p>
             For a moment there are no dancers at all. The screen fills with a
             lattice of thick beams, shaded first in green and blue and then in
-            red and magenta: solid 3D vector objects drawn in real time.
+            red and magenta. They look like solid 3D objects tumbling in
+            space, but, as the analysis of the code further down shows, they
+            are flat outlines drawn in real time.
           </p>
 
-          <img src="img/sota-image07.webp" alt="A lattice of solid 3D vector beams in green and in red" class="img-fluid my-4" />
+          <img src="img/sota-image07.webp" alt="A lattice of solid-looking vector beams in green and in red" class="img-fluid my-4" />
 
           <h3 class="mt-2">7. Textured Dancers</h3>
           <p>
@@ -579,6 +582,7 @@
               <sup><a id="sota-01-footnote-01-origin-01" href="#sota-01-footnote-01">[1]</a></sup>
             </p>
           </blockquote>
+          <h3 class="mt-4">Games and Remakes</h3>
           <p>
             Several members of Spaceballs later went into the games industry.
             Lone Starr, under his real name, used his video conversion program
@@ -863,6 +867,8 @@
             <a href="https://www.youtube.com/@petejefferson1350" target="_blank" rel="noopener">Pete Jefferson</a>, on YouTube
           </p>
 
+          <h3 class="mt-4" id="04c-sota">The Spaceballs Website and the Dancer's Interview</h3>
+
           <p>
             The group's own website is still online at
             <a href="https://spaceballs.untergrund.net/" target="_blank"
@@ -928,7 +934,7 @@
           </h2>
 
           <p>
-            Spaceballs were not alone. In the early and mid-1990s, a number of
+            Spaceballs was not alone. In the early and mid-1990s, a number of
             demos on other computers also built their animations from
             rotoscoped movement: figures traced, frame by frame, from video.
             Two of the best known came from the Atari scene.
@@ -1287,6 +1293,10 @@
             </li>
             <li>
               <a href="#04-sota">Creating the Demo</a>
+              <ul>
+                <li><a href="#04b-sota">How the Code Works</a></li>
+                <li><a href="#04c-sota">The Spaceballs Website and the Dancer's Interview</a></li>
+              </ul>
             </li>
             <li>
               <a href="#06-sota">Dancers on Other Machines</a>
