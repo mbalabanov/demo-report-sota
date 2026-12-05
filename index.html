@@ -767,6 +767,85 @@
             clips from this time ...
           </blockquote>
 
+          <h3 class="mt-4" id="04b-sota">Under the Hood: Reverse-Engineering the Code</h3>
+
+          <p>
+            For decades, viewers wondered how Spaceballs fit more than four
+            minutes of fluid, video-like animation onto a single 880 KB floppy
+            disk, and whether Skid Row's taunt about "lame programming" held
+            any truth. A frame-by-frame reverse engineering of the demo by
+            <a href="https://youtu.be/au7UHxl2kwI" target="_blank" rel="noopener">Pete Jefferson</a>, captured
+            by dumping the Amiga's memory every second frame and logging every
+            custom-chip bus cycle in WinUAE, reveals just how tightly engineered
+            the underlying engine actually is.
+          </p>
+
+          <p>
+            Rather than storing bitmaps or calculating 3D geometry in real
+            time, every figure in the demo, including the hands, the dancers and
+            even the tumbling lattice of vector beams, is stored as a flat 2D
+            polygon outline. While a single raw screen bitplane takes roughly
+            12.5 KB, a keyframe polygon outline takes only 100 to 200 bytes, and
+            in-between frames take as little as 8 bytes by storing only relative
+            offsets and a morphing ratio interpolated on the fly.
+          </p>
+
+          <p>
+            To render each frame at 25 frames per second using triple buffering,
+            the engine relies on four hardware tricks tailored to the Amiga
+            500's custom chips:
+          </p>
+
+          <ul>
+            <li>
+              <strong>Blitter Line-and-Fill Pipeline:</strong> The CPU clears
+              the buffer, uses the Blitter's single-dot XOR line mode to plot
+              one edge pixel per scanline (so overlapping polygons cancel out
+              cleanly via the even-odd rule), and fills the entire shape in a
+              single backwards Blitter pass.
+            </li>
+            <li>
+              <strong>Pointer Manipulation Instead of Pixel Copying:</strong>
+              Effects like the moiré interference patterns and the glowing
+              motion trails move almost no pixels. The moiré scene simply shifts
+              two bitplane pointers across a single static 640&times;512
+              concentric-circle image, while the echo effect rotates five
+              bitplane pointers across a ring of six buffers and uses a
+              pattern-mapped 32-color palette to create the smear.
+            </li>
+            <li>
+              <strong>Self-Looping Copper Lists:</strong> The pastel grid
+              backgrounds use 17 self-looping Copper blocks (around 900
+              instructions instead of more than 12,000), while the Blitter
+              computes the RGB color ramps and writes them directly into the
+              Copper list.
+            </li>
+            <li>
+              <strong>Interrupt-Driven Disk Streaming:</strong> The disk has no
+              standard file system; a custom trackloader streams 160 raw tracks
+              sequentially in the foreground wait loop, while a low-priority
+              Level 1 software interrupt pauses the loader every second vertical
+              blank to draw the next frame, keeping the animation running
+              without a single loading pause.
+            </li>
+          </ul>
+
+          <p>
+            The analysis also uncovered a hidden artifact on the disk: Track 90
+            contains a complete, unreferenced demo part featuring morphing
+            geometric shapes (a cross, a splat, a fleur-de-lis, a triangle and a
+            giant letter "S") that the trackloader skips right over, preserved on
+            the floppy more than thirty years after it was cut.
+          </p>
+
+          <div class="video-container my-4">
+            <iframe title="YouTube video" src="https://www.youtube-nocookie.com/embed/au7UHxl2kwI" frameborder="0"
+              allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="text-center">
+            <em>"How Spaceballs State of the Art Really Works" by Pete Jefferson</em>
+          </p>
+
           <p>
             The group's own website is still online at
             <a href="https://spaceballs.untergrund.net/" target="_blank"
@@ -1142,6 +1221,12 @@
               and in the
               <a href="https://dhs.nu/video.php?ID=50" target="_blank" rel="noopener">Dead Hackers Society
                 video database</a>, consulted December 5, 2026.</li>
+            <li>
+              Pete Jefferson,
+              <a href="https://youtu.be/au7UHxl2kwI" target="_blank" rel="noopener">"How Spaceballs State of the Art Really Works. Reverse-Engineering the Amiga Demo"</a>,
+              YouTube (December 5, 2026), for the memory-dump analysis, Blitter
+              and Copper breakdowns, and the unused Track 90 part.
+            </li>
             <li>The video recordings embedded in this article, on YouTube, and
               the screenshots taken from them.</li>
           </ul>
