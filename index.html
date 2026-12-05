@@ -767,75 +767,84 @@
             clips from this time ...
           </blockquote>
 
-          <h3 class="mt-4" id="04b-sota">Under the Hood: Reverse-Engineering the Code</h3>
+          <h3 class="mt-4" id="04b-sota">How the Code Works</h3>
 
           <p>
-            For decades, viewers wondered how Spaceballs fit more than four
-            minutes of fluid, video-like animation onto a single 880 KB floppy
-            disk, and whether Skid Row's taunt about "lame programming" held
-            any truth. A frame-by-frame reverse engineering of the demo by
-            <a href="https://youtu.be/au7UHxl2kwI" target="_blank" rel="noopener">Pete Jefferson</a>, captured
-            by dumping the Amiga's memory every second frame and logging every
-            custom-chip bus cycle in WinUAE, reveals just how tightly engineered
-            the underlying engine actually is.
+            How did Spaceballs fit more than four minutes of animation onto one
+            880 KB floppy disk? Pete Jefferson took the demo apart frame by
+            frame to find out. He ran it in the WinUAE emulator, saved the
+            Amiga's memory every second frame and logged every bus cycle of its
+            custom chips. What he found is a small, carefully built engine, and
+            a fair answer to Skid Row's jibe about "lame programming".
           </p>
 
           <p>
-            Rather than storing bitmaps or calculating 3D geometry in real
-            time, every figure in the demo, including the hands, the dancers and
-            even the tumbling lattice of vector beams, is stored as a flat 2D
-            polygon outline. While a single raw screen bitplane takes roughly
-            12.5 KB, a keyframe polygon outline takes only 100 to 200 bytes, and
-            in-between frames take as little as 8 bytes by storing only relative
-            offsets and a morphing ratio interpolated on the fly.
+            The demo stores no pictures and calculates no 3D. Every figure,
+            from the hands and the dancers to the lattice of beams that seems to
+            tumble in space, is kept as a flat polygon outline. The Amiga builds
+            its screen from layers called bitplanes, each holding one bit of
+            every pixel's color, and a single bitplane takes about 12.5 KB of
+            memory. A key frame of an outline takes only 100 to 200 bytes. The
+            frames in between can take as little as 8 bytes: they store only
+            small offsets and a blend ratio, and the demo works out the shape
+            between two key frames as it plays.
           </p>
 
           <p>
-            To render each frame at 25 frames per second using triple buffering,
-            the engine relies on four hardware tricks tailored to the Amiga
-            500's custom chips:
+            The demo shows 25 frames a second and draws into three screen
+            buffers in turn, so that one is on screen while the next is being
+            drawn. It relies on four tricks with the Amiga 500's custom chips:
           </p>
 
           <ul>
             <li>
-              <strong>Blitter Line-and-Fill Pipeline:</strong> The CPU clears
-              the buffer, uses the Blitter's single-dot XOR line mode to plot
-              one edge pixel per scanline (so overlapping polygons cancel out
-              cleanly via the even-odd rule), and fills the entire shape in a
-              single backwards Blitter pass.
+              <strong>Lines and fills by the Blitter.</strong> The Blitter is
+              the Amiga chip that moves and combines blocks of memory, and it
+              can also draw lines. The processor clears the buffer and has the
+              Blitter draw each outline in a special line mode that sets just
+              one dot per scanline and flips pixels instead of simply setting
+              them. A single pass of the Blitter, run backwards through memory,
+              then fills everything between the edges. Because the dots flip,
+              the area where two shapes overlap is left empty, following what
+              programmers call the even-odd rule.
             </li>
             <li>
-              <strong>Pointer Manipulation Instead of Pixel Copying:</strong>
-              Effects like the moiré interference patterns and the glowing
-              motion trails move almost no pixels. The moiré scene simply shifts
-              two bitplane pointers across a single static 640&times;512
-              concentric-circle image, while the echo effect rotates five
-              bitplane pointers across a ring of six buffers and uses a
-              pattern-mapped 32-color palette to create the smear.
+              <strong>Moving pointers instead of pixels.</strong> The
+              interference patterns and the glowing trails move almost no
+              pixels. The Amiga reads each bitplane from an address, called a
+              pointer, that can be changed every frame. The interference scene
+              uses one still picture of concentric circles, 640 by 512 pixels,
+              and moves two bitplane pointers across it. The trail effect keeps
+              six buffers in a ring and moves five bitplane pointers around it,
+              with a 32-color palette set up to turn the layered frames into a
+              smear.
             </li>
             <li>
-              <strong>Self-Looping Copper Lists:</strong> The pastel grid
-              backgrounds use 17 self-looping Copper blocks (around 900
-              instructions instead of more than 12,000), while the Blitter
-              computes the RGB color ramps and writes them directly into the
-              Copper list.
+              <strong>Copper lists that repeat themselves.</strong> The Copper
+              is a second small processor that changes colors and other display
+              settings at set points while the screen is drawn. For the pastel
+              grids in the background, the demo uses 17 blocks of Copper
+              instructions that loop back on themselves: about 900 instructions
+              instead of more than 12,000. The Blitter calculates the color
+              gradients and writes them straight into the Copper list.
             </li>
             <li>
-              <strong>Interrupt-Driven Disk Streaming:</strong> The disk has no
-              standard file system; a custom trackloader streams 160 raw tracks
-              sequentially in the foreground wait loop, while a low-priority
-              Level 1 software interrupt pauses the loader every second vertical
-              blank to draw the next frame, keeping the animation running
-              without a single loading pause.
+              <strong>Loading while the demo plays.</strong> The disk has no
+              ordinary file system. A loader written by the group reads its 160
+              tracks one after another whenever the demo is waiting. Every
+              second vertical blank, the short pause between two screen
+              refreshes, a low-priority interrupt stops the loader and draws
+              the next frame, so the animation never pauses to load.
             </li>
           </ul>
 
           <p>
-            The analysis also uncovered a hidden artifact on the disk: Track 90
-            contains a complete, unreferenced demo part featuring morphing
-            geometric shapes (a cross, a splat, a fleur-de-lis, a triangle and a
-            giant letter "S") that the trackloader skips right over, preserved on
-            the floppy more than thirty years after it was cut.
+            The analysis also turned up something the demo never shows. Track 90
+            of the disk holds a complete demo part that nothing in the code
+            calls: geometric shapes that morph into one another, among them a
+            cross, a splat, a fleur-de-lis, a triangle and a giant letter S. The
+            loader skips over it, so it has never appeared in the demo, but it
+            has been on the disk for more than thirty years.
           </p>
 
           <div class="video-container my-4">
