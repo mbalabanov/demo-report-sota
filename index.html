@@ -1091,9 +1091,98 @@
       </div>
     </div>
   </footer>
+  <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="photoModalLabel">Picture</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="photoModalImage" src="" alt="" class="img-fluid rounded" />
+          <p id="photoModalCaption" class="mt-2 mb-0"><em></em></p>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <button type="button" class="btn btn-outline-primary" id="photoPrev">&larr; Previous</button>
+          <span class="text-muted small" id="photoModalCounter"></span>
+          <button type="button" class="btn btn-outline-primary" id="photoNext">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="../js/bootstrap.bundle.min.js"></script>
   <script src="../js/search.js"></script>
   <script src="../js/a11y.js"></script>
+  <script>
+    (function () {
+      var photos = Array.prototype.slice
+        .call(document.querySelectorAll("main article img.img-fluid"))
+        .filter(function (img) {
+          return !img.closest(".carousel") && !img.closest(".card");
+        });
+      var modalEl = document.getElementById("photoModal");
+      if (!photos.length || !modalEl || typeof bootstrap === "undefined") return;
+
+      var modal = new bootstrap.Modal(modalEl);
+      var modalImage = document.getElementById("photoModalImage");
+      var modalCaption = document.querySelector("#photoModalCaption em");
+      var counter = document.getElementById("photoModalCounter");
+      var currentIndex = 0;
+
+      function captionFor(img) {
+        // The caption is the <em> in the centred paragraph that follows the picture, if there is one.
+        var next = img.nextElementSibling;
+        var em = next && next.matches("p.text-center") ? next.querySelector("em") : null;
+        var text = em ? em.textContent : img.getAttribute("alt") || "";
+        return text.replace(/\s+/g, " ").trim();
+      }
+
+      function showPhoto(index) {
+        currentIndex = (index + photos.length) % photos.length;
+        var img = photos[currentIndex];
+        modalImage.setAttribute("src", img.getAttribute("src"));
+        modalImage.setAttribute("alt", img.getAttribute("alt") || "");
+        modalCaption.textContent = captionFor(img);
+        counter.textContent = currentIndex + 1 + " / " + photos.length;
+      }
+
+      photos.forEach(function (img, i) {
+        img.style.cursor = "zoom-in";
+        img.setAttribute("role", "button");
+        img.setAttribute("tabindex", "0");
+        img.setAttribute("aria-label", "Enlarge picture");
+        img.addEventListener("click", function () {
+          showPhoto(i);
+          modal.show();
+        });
+        img.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            showPhoto(i);
+            modal.show();
+          }
+        });
+      });
+
+      document.getElementById("photoPrev").addEventListener("click", function () {
+        showPhoto(currentIndex - 1);
+      });
+      document.getElementById("photoNext").addEventListener("click", function () {
+        showPhoto(currentIndex + 1);
+      });
+
+      modalEl.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          showPhoto(currentIndex - 1);
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          showPhoto(currentIndex + 1);
+        }
+      });
+    })();
+  </script>
 </body>
 
 </html>
