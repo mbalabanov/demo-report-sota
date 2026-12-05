@@ -16,9 +16,9 @@
   <meta property="og:title"
     content="Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs" />
   <meta name="description"
-    content="State of the Art was a groundbreaking Amiga demo created by the Norwegian demogroup Spaceballs, released in 1992. This demo gained widespread acclaim for its innovative use of real-time 2D vector graphics, animation, and sound, becoming an iconic piece in the history of the demoscene." />
+    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made." />
   <meta property="og:description"
-    content="State of the Art was a groundbreaking Amiga demo created by the Norwegian demogroup Spaceballs, released in 1992. This demo gained widespread acclaim for its innovative use of real-time 2D vector graphics, animation, and sound, becoming an iconic piece in the history of the demoscene." />
+    content="State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made." />
   <meta property="og:image" content="https://marincomics.com/img/sota-header.webp" />
   <meta property="og:url" content="https://marincomics.com/sota/" />
   <meta property="og:type" content="article" />
@@ -27,7 +27,7 @@
   <meta name="twitter:title"
     content="Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs" />
   <meta name="twitter:description"
-    content="State of the Art was a groundbreaking Amiga demo created by the Norwegian demogroup Spaceballs, released in 1992, becoming an iconic piece in the history of the demoscene." />
+    content="State of the Art, the Amiga demo with which Spaceballs won The Party in 1992: the demo scene by scene, its reception, and how it was made." />
   <meta name="twitter:image" content="https://marincomics.com/img/sota-header.webp" />
   <meta name="keywords" content="Commodore Amiga, demoscene, Spaceballs, State of the Art" />
   <meta name="author" content="Marin Balabanov" />
@@ -36,11 +36,11 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "Demo Beats and MTV Vibes: History and Analysis of State of the Art by Spaceballs",
-      "description": "State of the Art was a groundbreaking Amiga demo created by the Norwegian demogroup Spaceballs, released in 1992. This demo gained widespread acclaim for its innovative use of real-time 2D vector graphics, animation, and sound, becoming an iconic piece in the history of the demoscene.",
+      "description": "State of the Art is the Amiga demo with which the Norwegian group Spaceballs won The Party in December 1992. Its dancers, traced from video and drawn as vector shapes, made it look like a music video. The demo scene by scene, its reception, and how it was made.",
       "image": "https://marincomics.com/img/sota-header.webp",
       "url": "https://marincomics.com/sota/",
       "datePublished": "2023-12-28T01:51:20+00:00",
-      "dateModified": "2026-07-27T08:25:43+00:00",
+      "dateModified": "2026-12-05T12:00:00+00:00",
       "inLanguage": "en",
       "keywords": "Commodore Amiga, demoscene, Spaceballs, State of the Art",
       "author": { "@type": "Person", "@id": "https://marincomics.com/#person", "name": "Marin Balabanov", "url": "https://marincomics.com/" },
@@ -64,8 +64,18 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarMarinComics">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link link-light" href="https://marincomics.com/writing.html">Writing</a>
+          <li class="nav-item dropdown">
+            <a class="nav-link link-light dropdown-toggle" href="https://marincomics.com/writing.html" id="writingMenu"
+              role="button" data-bs-toggle="dropdown" aria-expanded="false">Writing</a>
+            <ul class="dropdown-menu" aria-labelledby="writingMenu">
+              <li><a class="dropdown-item" href="https://marincomics.com/writing.html">All Articles</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="https://marincomics.com/demoscene.html">The Demoscene</a></li>
+              <li><a class="dropdown-item" href="https://marincomics.com/hackathons-and-conventions.html">Hackathons and Conventions</a></li>
+              <li><a class="dropdown-item" href="https://marincomics.com/retro-computing.html">Retro Computing and Gaming</a></li>
+              <li><a class="dropdown-item" href="https://marincomics.com/comics-and-art.html">Comics and Art</a></li>
+              <li><a class="dropdown-item" href="https://marincomics.com/tech-and-tools.html">Technology and Tools</a></li>
+            </ul>
           </li>
           <li class="nav-item">
             <a class="nav-link link-light" href="https://marincomics.com/dev.html">Dev</a>
@@ -99,15 +109,16 @@
           </h2>
 
           <p class="lead">
-            Let's take a detailed look at "State of the Art", a groundbreaking
-            demo for the Commodore Amiga created by the Norwegian demogroup
-            Spaceballs, released in 1992. This demo gained widespread acclaim
-            for its innovative use of real-time 2D vector graphics, animation,
-            and sound, becoming an iconic piece in the history of the Amiga
-            demoscene.
+            <em>State of the Art</em> is the Amiga demo with which the
+            Norwegian group Spaceballs won The Party in December 1992. Its
+            dancers, traced from video footage and drawn as vector shapes, made
+            it look like a music video, and it changed what people thought a
+            demo could be. Here is a close look at the demo, how it was
+            received, and how it was made.
           </p>
           <p class="text-center">
             <span class="badge rounded-pill text-bg-secondary">January 2024</span>
+            <span class="badge rounded-pill text-bg-secondary">Revised December 2026</span>
           </p>
 
           <div class="alert alert-primary">
@@ -117,24 +128,24 @@
             <div class="row mb-4">
               <div class="col-md-6">
                 <p>
-                  <strong>Platform:</strong> Commodore Amiga 500<br />
+                  <strong>Platform:</strong> Commodore Amiga 500 (OCS)<br />
                   <strong>Video Capture:</strong>
                   <a href="https://youtu.be/89wq5EoXy-0" target="_blank" rel="noopener">https://youtu.be/89wq5EoXy-0</a>
                   <br />
-                  <strong>Duration:</strong> 4 Minutes 12 Seconds<br />
-                  <strong>Released at:</strong> "The Party II" Denmark
-                  (Christmas 1992)<br />
-                  <strong>Award:</strong> First Prize in the category Amiga
-                  Demo
+                  <strong>Duration:</strong> 4 minutes 12 seconds<br />
+                  <strong>Released at:</strong> The Party 1992, Aars, Denmark
+                  (December 27 to 29, 1992)<br />
+                  <strong>Result:</strong> First place in the Amiga demo
+                  competition
                 </p>
               </div>
               <div class="col-md-6">
                 <p>
                   <strong>Created by:</strong> Spaceballs<br />
                   <strong>Code:</strong> Lone Starr and Major Asshole<br />
-                  <strong>Music:</strong> Travolta<br />
-                  <strong>Graphics:</strong> Tmb Designs<br />
-                  <strong>Demo Group Infos:</strong>
+                  <strong>Music:</strong> Travolta (loader tune by Vinnie)<br />
+                  <strong>Graphics:</strong> TMB Designs<br />
+                  <strong>Demo Group Info:</strong>
                   <a href="https://demozoo.org/groups/3/" target="_blank"
                     rel="noopener">https://demozoo.org/groups/3/</a>
                 </p>
@@ -142,35 +153,35 @@
             </div>
           </div>
           <p>
-            Imagine storing a full music video with music and graphical
-            effects on a single 3.5" disk in the Amiga format that had a
-            capacity of 880KB. This is what the "State of the Art" demo was. A
-            full MTV quality music video executed in realtime on a forty year
-            old machine, the
-            <a href="https://en.m.wikipedia.org/wiki/Amiga" target="_blank" rel="noopener">Commodore Amiga</a>
-            with 7.16 MHz and half a Megabyte of RAM.
+            Imagine a complete music video, with its soundtrack and its
+            effects, on a single 3.5-inch floppy disk that holds 880 KB. That is
+            what <em>State of the Art</em> was: a dance video in the style of
+            MTV, calculated in real time by a
+            <a href="https://en.wikipedia.org/wiki/Amiga" target="_blank" rel="noopener">Commodore Amiga</a>
+            500, a home computer whose processor runs at about 7 MHz and which
+            came with half a megabyte of memory. The machine is now almost
+            forty years old.
           </p>
 
           <p>
-            One of the most striking aspects of this demo is its use of
-            animated vector sequences converted from real-life video footage.
-            Rendering images using geometric shapes like lines and curves.
+            The dancers are what make it striking. Their movements come from
+            real video footage, turned into animated vector shapes: outlines and
+            filled areas that the computer draws anew for every frame.
           </p>
 
           <p>
-            Before we start, a quick reminder, what
-            <a href="https://en.m.wikipedia.org/wiki/Demoscene" target="_blank" rel="noopener">demos</a>
-            are. They are non-interactive realtime multimedia presentation
-            created by hobbyist enthusiasts, primarily to showcase their
-            programming, graphical, and musical skills, often pushing to the
-            limits of the hardware’s capabilities.
+            A quick reminder of what
+            <a href="https://en.wikipedia.org/wiki/Demoscene" target="_blank" rel="noopener">demos</a>
+            are: non-interactive audiovisual programs that run in real time,
+            made by hobbyists to show off their skill at coding, graphics and
+            music, often by making a computer do more than its makers thought
+            it could.
           </p>
 
           <p>
-            And now we'll take a look at a video recording of the "State of
-            the Art" demo by
+            Here is a recording of <em>State of the Art</em> by
             <a href="https://demozoo.org/groups/3/" target="_blank" rel="noopener">Spaceballs</a>
-            on Youtube.
+            on YouTube.
           </p>
 
           <div class="video-container my-4">
@@ -179,199 +190,188 @@
           </div>
 
           <p class="text-center">
-            <em>A video capture of the "State of the Art" demo by Spaceballs in
+            <em>A video capture of <em>State of the Art</em> by Spaceballs in
               all its glory.</em>
           </p>
 
           <p>
-            When the audience at the demoparty "The Party" in 1992 saw the
-            "State of the Art" demo on the Commodore Amiga, they were blown
-            away. It looked like a freaky, avantgarde music video that would
-            not have been out of place on MTV. The Norwegian demogroup
-            Spaceballs combined real-time 2D vector graphics, animation, and
-            sound in their demo.
+            When the audience at The Party saw <em>State of the Art</em> in
+            December 1992, many of them were stunned. It looked like an
+            avant-garde music video that would not have been out of place on
+            MTV, and it later did reach television: according to the Wikipedia
+            article on the group, it was shown on MTV and on the French
+            television program <em>Micro Kid's</em>.<sup><a
+                id="sota-01-footnote-03-origin-01" href="#sota-01-footnote-03">[3]</a></sup>
           </p>
 
           <p>
-            Spaceballs musician included a driving, energetic electronic
-            soundtrack that blends elements of techno and chiptune styles in
-            the demo. It has fast tempo, rhythmic beats, and the use of
-            synthesizer sounds that were typical of the era.
+            The music is by Travolta, a track called "Condom Corruption": fast,
+            driving techno of the early 1990s, built from sampled synthesizer
+            sounds. The short tune that plays while the demo loads is by
+            Vinnie.<sup><a id="sota-01-footnote-03-origin-02" href="#sota-01-footnote-03">[3]</a></sup>
           </p>
 
           <h2 class="mt-5 text-secondary" id="01-sota">
-            Analysing the Audio-Visual Art
+            Analyzing the Audio-Visual Art
           </h2>
 
           <p>
-            "State of the Art" was presented to the demoscene in 1992 at a
-            demoparty in Denmark. This is an event where enthusiasts and
-            creators in the demoscene community gather to share, celebrate,
-            and compete in creating demos. A group of teenagers from Norway
-            created the "State of the Art" demo. They called themselves
-            Spaceballs, just like the Mel Brooks pastiche of Star Wars from
-            the 1980s. The demo blew the minds of the audience. It not only
-            won the hearts and minds of the participants but was awarded first
-            prize in the category Amiga Demo.
+            <em>State of the Art</em> was shown at The Party 1992, held from
+            December 27 to 29 in Aars, Denmark. At a demoparty, people from the
+            scene meet for a few days to show their work, compete and
+            celebrate. The makers of the demo were teenagers from Norway. Their
+            group was named after <em>Spaceballs</em>, Mel Brooks's 1987 parody
+            of <em>Star Wars</em>, and most members took their handles from its
+            characters. The demo won the Amiga demo competition.
           </p>
 
           <p>
-            And now a deep dive into the different sections of the demo...
+            Here is the demo, scene by scene.
           </p>
 
-          <img src="img/sota-image01.webp" alt="Overview of State of the Art" class="img-fluid my-4" />
+          <img src="img/sota-image01.webp" alt="A hand and the words STATE and ART from the opening of the demo" class="img-fluid my-4" />
 
-          <h3 class="mt-2">1. Demo Intro</h3>
+          <h3 class="mt-2">1. Opening</h3>
           <p>
-            The demo starts with the Spaceballs logo, followed by the title
-            "State of the Art" appearing on the screen. The text is presented
-            in a stylized, futuristic font that sets the tone for the rest of
-            the demo.
+            The demo opens on a white screen that turns purple and pulls back
+            to reveal a hand. The title follows in heavy block capitals,
+            STATE and ART, and a card announces a "Spaceballs Production".
+            Cheeky slogans flash up between the scenes: "LOTSA FUNK GFX",
+            "LOTSA NICE MUSIC" and "VOTE! UGLY MUSIC".
           </p>
 
-          <img src="img/sota-image02.webp" alt="Intro of the demo" class="img-fluid my-4" />
+          <img src="img/sota-image02.webp" alt="The Spaceballs Production title card, a dancer over a pattern of rings, and the slogan LOTSA FUNK GFX" class="img-fluid my-4" />
 
           <h3 class="mt-2">2. Dancing Silhouettes</h3>
           <p>
-            The first main scene features silhouettes of dancers in various
-            poses. The dancers are represented by 2D vector graphics, with
-            their movements being smoothly animated. The animation is
-            synchronized to the electronic music track, creating an immersive
-            audiovisual experience.
+            Then come the dancers: solid silhouettes that change color from cut
+            to cut, pale blue on black, dark red on white, black on a soft
+            gradient. They move smoothly, in time with the music. Lone Starr
+            wanted the demo to update the screen every second frame, which on
+            a European Amiga means 25 pictures a second.
           </p>
 
-          <img src="img/sota-image03.webp" alt="The Silhouettes of Dancers" class="img-fluid my-4" />
+          <img src="img/sota-image03.webp" alt="Silhouettes of dancers in different colors" class="img-fluid my-4" />
 
-          <h3 class="mt-2">3. Rotating Objects</h3>
+          <h3 class="mt-2">3. Geometric Shapes</h3>
           <p>
-            This scene showcases rotating 2D objects, such as stars and
-            triangles. The objects morph and change shape as they rotate,
-            demonstrating the capabilities of the Amiga's graphics hardware.
+            Between the dance sequences, flat geometric shapes take over the
+            screen: a triangle made of triangles, a star, a circle with a
+            cross beneath it. The dancers return on bright gradients and on
+            backgrounds of grainy noise.
           </p>
 
-          <img src="img/sota-image04.webp" alt="Triangles, circles and stars rotating" class="img-fluid my-4" />
+          <img src="img/sota-image04.webp" alt="Triangles, a star and a circle with a cross, and dancers on gradients" class="img-fluid my-4" />
 
-          <h3 class="mt-2">4. Spiraling Patterns</h3>
+          <h3 class="mt-2">4. Interference Patterns</h3>
           <p>
-            In this scene, the demo displays spiraling patterns that
-            continuously morph and change shape. These intricate patterns are
-            rendered in real-time and are synchronized with the pulsating
-            electronic soundtrack, providing a mesmerizing visual experience.
+            In this scene the dancers move against rings of fine lines that
+            overlap into shimmering moiré patterns, an effect that was old even
+            in 1992. Here it is used with such timing that it looks new.
           </p>
 
-          <img src="img/sota-image05.webp" alt="Patterns spiraling across the dancing silhouettes"
+          <img src="img/sota-image05.webp" alt="Dancers over shimmering rings of lines, and the slogans VOTE! UGLY MUSIC and LOTSA NICE MUSIC"
             class="img-fluid my-4" />
 
-          <h3 class="mt-2">5. Waveform Visualizer</h3>
+          <h3 class="mt-2">5. Trails and Textures</h3>
           <p>
-            The demo features a waveform visualizer that responds to the beats
-            and frequencies of the music track. The waveforms are rendered as
-            white lines on a black background, creating a mesmerizing, dynamic
-            effect that adds another layer of depth to the audiovisual
-            experience.
+            The silhouettes start to leave trails behind them and break up
+            into grain. A four-pointed star hangs over a field of static, and a
+            dancer dissolves into blocks of color.
           </p>
 
-          <img src="img/sota-image06.webp" alt="The dancing silhouettes get distorted by the waveform visualizer"
+          <img src="img/sota-image06.webp" alt="A dancer leaving a trail, a star over static, and a dancer breaking up into texture"
             class="img-fluid my-4" />
 
-          <h3 class="mt-2">6. Wireframe Cityscape</h3>
+          <h3 class="mt-2">6. Vector Beams</h3>
           <p>
-            A 3D wireframe cityscape is presented, with buildings and
-            structures appearing to be drawn in real-time. This showcases the
-            Amiga's ability to render complex 3D scenes.
+            For a moment there are no dancers at all. The screen fills with a
+            lattice of thick beams, shaded first in green and blue and then in
+            red and magenta: solid 3D vector objects drawn in real time.
           </p>
 
-          <img src="img/sota-image07.webp" alt="Vector cityscapes drawn in real-time" class="img-fluid my-4" />
+          <img src="img/sota-image07.webp" alt="A lattice of solid 3D vector beams in green and in red" class="img-fluid my-4" />
 
-          <h3 class="mt-2">7. Kaleidoscope</h3>
+          <h3 class="mt-2">7. Textured Dancers</h3>
           <p>
-            This scene features a kaleidoscope effect, with the screen filled
-            with an ever-changing array of symmetrical patterns. The patterns
-            react to the music, creating a hypnotic and synchronized
-            audiovisual experience.
+            The dancers come back, now drawn in grain and speckle on dark
+            backgrounds, as if seen through a dusty window.
           </p>
 
-          <img src="img/sota-image08.webp" alt="The dancing silhouettes in a kaleidoscope of glitch effects"
+          <img src="img/sota-image08.webp" alt="Dancers drawn in grain and speckle on dark backgrounds"
             class="img-fluid my-4" />
 
-          <h3 class="mt-2">8. Dancers Reprise as Oulines</h3>
+          <h3 class="mt-2">8. Dancers as Outlines</h3>
           <p>
-            The dancers from the earlier scene return, this time with new
-            poses and animations. Their movements continue to be synchronized
-            to the music, further emphasizing the tight integration of visual
-            and auditory elements in the demo.
+            In the next scene the figures are reduced to thin black outlines
+            over pale gradients, and they still move with the beat.
           </p>
 
-          <img src="img/sota-image09.webp" alt="The dancers are transformed into outlines over a light gradient"
+          <img src="img/sota-image09.webp" alt="The dancers as thin outlines over pale gradients"
             class="img-fluid my-4" />
 
-          <h3 class="mt-2">9. Credits and Greetings</h3>
+          <h3 class="mt-2">9. Finale and End Screen</h3>
           <p>
-            The demo concludes with a credits sequence, acknowledging the
-            individuals responsible for the creation of "State of the Art."
-            The names of the group members and their roles are presented in a
-            stylish font, accompanied by greetings to other demoscene groups
-            and individuals.
+            The finale throws the dancers against rapidly flashing patterns of
+            rings and lines, before the demo stops on a plain white end screen:
+            "PHEW! SPACEBALLS. SIMPLY STATE OF THE ART".
           </p>
 
           <p>
-            The original version of "State of the Art" that was released at
-            the demoparty only ran on an Amiga 500. It crashed on an Amiga
-            1000 and 1200. So weeks after the release, a demogroup called
-            Skid-Row debugged and corrected the demo to make it run on other
-            models of the Amiga.
-          </p>
-
-          <p>
-            While debugging the demo and implementing the fix, Skid-Row took
-            the opportunity to add a disrespectful comment (or "dis") to the
-            final screen saying:
+            The version shown at the party ran only on an Amiga 500. It
+            crashed on other models, among them the Amiga 1200. About a week
+            after the party, the group Skid Row produced a fixed
+            version. Wikipedia names Stingray of Skid Row as the coder who
+            did it.<sup><a id="sota-01-footnote-03-origin-03" href="#sota-01-footnote-03">[3]</a></sup>
+            The recording above shows this fixed version,
+            and Skid Row took the chance to add a jibe of its own to the
+            end screen:
           </p>
           <blockquote class="alert alert-light">
-            How could this demo win????? Lame programming and useless
-            trackloader"
+            SKID ROW DEBUGGED IT.. How could this demo win????? Lame programming
+            and useless trackloader
           </blockquote>
 
-          <p>This was, of course, a friendly taunt.</p>
+          <p>
+            It was meant as a friendly taunt, though Lone Starr did not take it
+            entirely that way, as his account further down shows.
+          </p>
 
-          <img src="img/sota-image10.webp" alt="The finale with the credits and greetings" class="img-fluid my-4" />
+          <img src="img/sota-image10.webp" alt="The finale with flashing rings, and the end screen with Skid Row's message" class="img-fluid my-4" />
 
           <h2 class="mt-5 text-secondary" id="02-sota">
             Reviews by Demosceners and Competitors
           </h2>
 
           <p>
-            When Spaceballs released "State of the Art", the demo was
-            well-received. Some demoscener lauded the amazing graphics, the
-            realistic dancing sillhouettes, the length of the demo and the
-            pumping music. It deservedly won.
+            <em>State of the Art</em> was well received when it came out. Many
+            praised the graphics, the realistic dancers, the length of the demo
+            and its pumping music. It deserved to win.
           </p>
 
           <p>
-            But there were also critical voices. Some didn't think that it
-            acted more like a prerecorded animation and not like a demo.
-            Others didn't like the techno music.
+            There were critics too. Some felt it was closer to a prerecorded
+            animation than to a real demo, which in their eyes had to show off
+            code. Others simply did not like techno.
           </p>
 
           <p>
-            In the years since its release, "State of the Art" has risen in
-            recognition to a reverential level. Not only Amiga enthusiasts
-            sing it praise on
+            Since then its reputation has only grown. On
             <a href="https://www.pouet.net/prod.php?which=99" target="_blank" rel="noopener">the demo's page on
               pouet.net</a>
-            but also fans of modern systems.
+            it is praised by Amiga fans and by people who came to the scene on
+            other machines.
           </p>
 
           <p>
-            Here is an interesting comment by
-            <a href="https://www.pouet.net/user.php?who=17715" target="_blank" rel="noopener">Hannibal</a>, a member of
-            the demogroup Anarchy who came in second with their
-            work on
-            <a href="https://www.pouet.net/prod.php?which=3091" target="_blank" rel="noopener">3D-DEMO 2</a>
-            at the demoparty
-            <a href="https://www.pouet.net/party.php?which=45&when=1992" target="_blank" rel="noopener">The Party II</a>
-            where "State of the Art" won first prize in the category Amiga
-            demo. <strong>User "Hannibal" on January 3, 2016:</strong>
+            One comment stands out. It is by
+            <a href="https://www.pouet.net/user.php?who=17715" target="_blank" rel="noopener">Hannibal</a> of the
+            group Anarchy, whose
+            <a href="https://www.pouet.net/prod.php?which=3091" target="_blank" rel="noopener">3D Demo II</a>
+            came second in the same competition at
+            <a href="https://www.pouet.net/party.php?which=45&when=1992" target="_blank" rel="noopener">The Party 1992</a>,
+            behind <em>State of the Art</em>. <strong>User "Hannibal" on
+            January 3, 2016:</strong>
           </p>
 
           <blockquote class="alert alert-secondary text-center">
@@ -381,14 +381,14 @@
             (I also didn't like it because it beat my own demo :-)
           </blockquote>
 
-          <p>Here are some of the other reactions and comments.</p>
+          <p>Here are some of the other reactions.</p>
 
-          <p><strong>User "analogue" on Juli 28, 2000:</strong></p>
+          <p><strong>User "analogue" on July 28, 2000:</strong></p>
           <blockquote class="alert alert-secondary text-center">
             One of the best demo ever released.
           </blockquote>
 
-          <p><strong>User "sin" on August 21, 2000: </strong></p>
+          <p><strong>User "sin" on August 21, 2000:</strong></p>
           <blockquote class="alert alert-secondary text-center">
             How can a kid get into a party and turn the scene upside down with
             a demo? Wanna find out? get you emus ready, or better kickstart
@@ -397,12 +397,12 @@
             where it all started.
           </blockquote>
 
-          <p><strong>User "Trauma Zero" on May 31, 2001</strong></p>
+          <p><strong>User "Trauma Zero" on May 31, 2001:</strong></p>
           <blockquote class="alert alert-secondary text-center">
             Mother of all demos...Simply beautifull, music rocksss !!!!!!!!!
           </blockquote>
 
-          <p><strong>User "alexkidd" on August 6, 2001</strong></p>
+          <p><strong>User "alexkidd" on August 6, 2001:</strong></p>
 
           <blockquote class="alert alert-secondary text-center">
             I'm not really a oldschool aficionado, but this demo is one of my
@@ -410,7 +410,7 @@
             possible.
           </blockquote>
 
-          <p><strong>User "VindicatioN" on August 16, 2003</strong></p>
+          <p><strong>User "VindicatioN" on August 16, 2003:</strong></p>
           <blockquote class="alert alert-secondary text-center">
             Often heralded as the greatest Amiga demo ever made (good
             arguments for and against both ways), it sure made a *huge*
@@ -431,80 +431,82 @@
             to match at the time.<br />A comment most often heard was that it
             was good enough to put on MTV. Seeing it today on bigger monitors,
             I always feel like that final strobe sequence is going to give me
-            a seizure. 😆<br />Definitely a classic, and deserving of a:
+            a seizure. 😆<br />Definitely a classic, and deserving of a: [thumbs up]
           </blockquote>
 
           <p>
-            Maybe the level of hyperbole in most of the overwhelmingly
-            positive comments there is exaggerated and unwarranted. There are
-            other great demos of the same vitage on the Amiga e.g. "Hardwired"
-            by Crionics and The Silents (1991), and "Desert Dream" by Kefrens
-            (1993). And the 2000s brought a large variety of beatiful and
-            remarkable demos by demo groups like Farbrausch and Fairlight. But
-            all the exuberant praise for "State of the Art" is an expression
-            of true admiration and enthusiasm
+            The praise on Pouët can run to hyperbole. The Amiga had other great
+            demos in those years, such as <em>Hardwired</em> by Crionics and
+            The Silents (1991) and <em>Desert Dream</em> by Kefrens (1993), and
+            the 2000s brought many more from groups like Farbrausch and
+            Fairlight. But the enthusiasm for <em>State of the Art</em> is
+            genuine, and it has lasted for more than thirty years.
           </p>
 
-          <img src="img/raw-sota-reviews.webp" alt="The reviews of the demo in the R.A.W. diskmag"
+          <img src="img/raw-sota-reviews.webp" alt="Reviews of the demo in the R.A.W. diskmag"
             class="img-fluid my-4" />
           <p class="text-center">
-            <em>Some of the scathing reviews in Spaceballs' own diskmag
-              R.A.W.</em>
+            <em>Some of the scathing reviews in the diskmag R.A.W.</em>
           </p>
 
           <p>
-            One of the negative reviewers even speculated that Spaceballs'
-            "State of the Art" might have been inspired by a slightly similar
-            demo on the Amiga called <a href="https://demozoo.org/productions/143739/" target="_blank"
-              rel="noopener">Deformations</a> which was released in the
-            spring of the same year at the Polish demoparty Warszawa 1992. It
-            was also awarded first place. It has a very different nature but
-            also features silhouettes of dancers to sampled music with vocals.
+            One of the critics even suggested that <em>State of the Art</em>
+            owed something to
+            <a href="https://demozoo.org/productions/143739/" target="_blank"
+              rel="noopener">Deformations</a> by the group Deform, which had won
+            the Amiga demo competition at the Warszawa Party in Poland in March
+            1992. It is a very different demo, but it also shows silhouettes of
+            dancers, set to sampled music with vocals.
           </p>
           <div class="video-container my-4">
             <iframe title="YouTube video" src="https://www.youtube-nocookie.com/embed/yN3JkL6nhKU" frameborder="0"
               allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
 
-          <p class="text-center">"Deformations" by Deform (1992)</p>
+          <p class="text-center"><em>Deformations</em> by Deform (1992)</p>
 
           <h2 class="mt-5 text-secondary" id="03-sota">
             Shine on, you crazy Spaceballs: Other Works
           </h2>
 
           <p>
-            Spaceballs is probably Norway's oldest existing demogroup. They
-            still active today and have a large repertoire.
-            <a href="https://www.pouet.net/groups.php?which=68" target="_blank" rel="noopener">Their page on
+            Spaceballs was founded in Halden in the late 1980s, and according
+            to Wikipedia it is the oldest demogroup in Norway that is still
+            active.<sup><a id="sota-01-footnote-03-origin-04" href="#sota-01-footnote-03">[3]</a></sup>
+            <a href="https://www.pouet.net/groups.php?which=68" target="_blank" rel="noopener">Its page on
               pouet.net</a>
-            lists around a hundred productions (including their diskmags) over
-            more than two decades.
+            lists about 130 productions, disk magazines included, from 1990
+            to 2026.
           </p>
 
           <p>
-            Beside "State of the Art", their most notable demos are: "9
-            Fingers" and "Wayfarer".
+            Besides <em>State of the Art</em>, its best-known demos are
+            <em>9 Fingers</em> and <em>Wayfarer</em>.
           </p>
 
           <h3 class="mt-4">9 Fingers (1993)</h3>
           <p>
-            A year after "State of the Art", Spaceballs released the
-            impressive demo called "9 Fingers" (see
-            <a href="https://www.pouet.net/prod.php?which=100" target="_blank" rel="noopener">pouet.net</a>). It came in
-            fourth at "The Party" in 1993. This time they asked
-            two of their female friends to dance and filmed them with a video
-            camera.
+            A year after <em>State of the Art</em>, Spaceballs released
+            <em>9 Fingers</em> (see
+            <a href="https://www.pouet.net/prod.php?which=100" target="_blank" rel="noopener">pouet.net</a>), which
+            came fourth in the Amiga demo competition at The Party 1993. The
+            group went back to the idea that had made it famous and took it
+            further. Again two dancers were filmed on video, but this time
+            every frame was digitized and traced, and the figures were drawn
+            with detail inside their outlines instead of as flat silhouettes.
+            The title, according to Wikipedia, comes from Lone Starr, who broke
+            a finger while working on the demo.<sup><a id="sota-01-footnote-03-origin-05"
+                href="#sota-01-footnote-03">[3]</a></sup>
           </p>
           <div class="video-container my-4">
             <iframe title="YouTube video" src="https://www.youtube-nocookie.com/embed/tGetanBEKK8" frameborder="0"
               allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
-          <p class="text-center">"9 Fingers" by Spaceballs</p>
+          <p class="text-center"><em>9 Fingers</em> by Spaceballs</p>
 
           <p>
-            The original footage of the dancing ladies in "9 Fingers" can
-            still be found in the Youtube documentary "Two Women that changed
-            the Amiga Demo scene".
+            The original footage of the dancers can be seen in the YouTube video
+            "Two women that changed the Amiga Demo scene".
           </p>
 
           <div class="video-container my-4">
@@ -513,17 +515,16 @@
           </div>
 
           <p class="text-center">
-            <em>The documentary "Two Women that changed the Amiga Demo scene"
-              on Youtube</em>
+            <em>"Two women that changed the Amiga Demo scene" on YouTube</em>
           </p>
 
           <h3 class="mt-4">Wayfarer (1992)</h3>
 
           <p>
-            In 1992, Spaceballs released "Wayfarer" at "The Gathering"
-            demoparty (April 15 - 19 1992). It won first prize at the party
-            (see
-            <a href="https://www.pouet.net/prod.php?which=2964" target="_blank" rel="noopener">demo entry on
+            Eight months before <em>State of the Art</em>, in April 1992,
+            Spaceballs won the Amiga demo competition at The Gathering in
+            Norway with <em>Wayfarer</em> (see
+            <a href="https://www.pouet.net/prod.php?which=2964" target="_blank" rel="noopener">its entry on
               pouet.net</a>).
           </p>
 
@@ -531,33 +532,28 @@
             <iframe title="YouTube video" src="https://www.youtube-nocookie.com/embed/aEL76P-mYKY" frameborder="0"
               allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
-          <p class="text-center">"Wayfarer" by Spaceballs</p>
+          <p class="text-center"><em>Wayfarer</em> by Spaceballs</p>
 
-          <h3 class="mt-4">R.A.W. Diskmag (1991 - 1995)</h3>
+          <h3 class="mt-4">R.A.W. Diskmag (1991 to 1995)</h3>
 
           <p>
-            Individual Members of group have been very active in the demoscene
-            community, participating in and sometimes organizing demoparties
-            and other community events. In the 1990s, Spaceballs also released
-            nine issues of the diskmag “R.A.W” (short for “Random Article
-            Writer”).
+            The diskmag <em>R.A.W.</em> (short for "Random Article Writer")
+            ran to nine issues. According to Wikipedia, its makers joined
+            Spaceballs in April 1993.<sup><a id="sota-01-footnote-03-origin-06" href="#sota-01-footnote-03">[3]</a></sup>
           </p>
           <p>
-            A diskmag is an electronic magazine distributed on a floppy disk.
-            They are written, edited and distributed by enthusiasts in the
-            scene. Some diskmags are simply text files with some rudimentary
-            diagrams composed of letter characters (ASCII art). Others are
-            complete applications with artful user interfaces, virtual pages
-            with formatted text and graphics. It was good form for many
-            diskmags in the demoscene to start with intros that presented
-            graphics, effects and music. The more elaborate demoscene diskmags
-            had accompanying tracks of new music playing in the background
-            while users read the articles.
+            A diskmag is a magazine distributed on floppy disk, written, edited
+            and passed around by people in the scene. Some were plain text
+            files with a few diagrams made of letters and symbols (ASCII art).
+            Others were programs in their own right, with designed pages,
+            graphics and their own interface. Many opened with an intro of
+            graphics, effects and music, and the more elaborate ones played new
+            music in the background while you read.
           </p>
           <p>
-            This is what Daniel Botz wrote about diskmags in his doctorial
-            thesis "Kunst, Code und Maschine. Die Ästhetik der
-            Computer-Demoszene" (translated by the writer of this piece):
+            Daniel Botz describes diskmags in his doctoral thesis <em>Kunst,
+            Code und Maschine: Die Ästhetik der Computer-Demoszene</em> (my
+            translation):
           </p>
           <blockquote class="alert alert-light">
             <p>
@@ -577,28 +573,19 @@
             </p>
           </blockquote>
           <p>
-            Spaceballs pushed the boundaries of what was possible in demo
-            programming on the Amiga. They are electronic artists of the
-            underground. Their work has influenced many other demoscene groups
-            and individuals, inspiring new techniques and styles. Beyond
-            technical prowess, Spaceballs' demos are known for their
-            distinctive artistic style, often featuring bold colors,
-            innovative graphics, and synchronized music. The music in their
-            demos is an integral part of the experience, often driving the
-            pace and mood of the visuals.
-          </p>
-          <p>
-            Spaceballs' contribution to the demoscene goes beyond just their
-            technical achievements; they have been a part of shaping the
-            culture and artistic expression within the community, inspiring
-            generations of programmers, artists, and musicians within the
-            demoscene and- beyond.
+            Several members of Spaceballs later went into the games industry.
+            Lone Starr, under his real name, used his video conversion program
+            on the Funcom game <em>Winter Gold</em> in
+            1995.<sup><a id="sota-01-footnote-03-origin-07" href="#sota-01-footnote-03">[3]</a></sup>
           </p>
 
           <p>
-            Years later two other demosceners even recreated the demo on the
-            PC using purely character-based
-            <a href="https://en.wikipedia.org/wiki/ANSI_art" target="_blank" rel="noopener">ANSI art</a>.
+            The demo has been remade, too. In February 1997, Z of Pulpe and
+            Vodka of Saturne rebuilt <em>State of the Art</em> for the PC out
+            of nothing but text characters, as
+            <a href="https://en.wikipedia.org/wiki/ANSI_art" target="_blank" rel="noopener">ANSI art</a>,
+            and came fifth with it at the Volcanic party.<sup><a
+                id="sota-01-footnote-04-origin-01" href="#sota-01-footnote-04">[4]</a></sup>
           </p>
 
           <div class="video-container my-4">
@@ -606,75 +593,76 @@
               allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
           <p class="text-center">
-            An MS-DOS recreation of "State of the Art" using only ANSI
-            characters by Pulpe and Saturne (1997).
+            <em>The MS-DOS remake of <em>State of the Art</em> in ANSI
+              characters by Pulpe and Saturne (1997).</em>
           </p>
 
           <h2 class="mt-5 text-secondary" id="04-sota">Creating the Demo</h2>
 
           <p>
-            Now it is time to delve into the demo's history, which starts in
-            the past, because that is how history works, and the demo was
-            created in the summer of 1992 (which happens to be in the past).
+            The story of the demo begins, as histories do, in the past: in the
+            summer of 1992.
           </p>
 
           <p>
-            Over the years, Spaceballs had an ever changing roster with many
-            different members, but this particular demo was created by Lone
-            Starr, Major Asshole, Travolta and TmbDesign.
+            Spaceballs had a changing roster over the years, but this demo was
+            made by four people: Lone Starr and Major Asshole, the coders,
+            Travolta, the musician, and TMB Designs, the graphic artist.
           </p>
 
           <p>
-            The group used a video camcorder to record two girls of
-            approximately their age who were dance enthusiasts. They would use
-            this footage as the basis for the dancing figures. But getting
-            there was not easy.
-          </p>
-
-          <p>
-            Lone Starr and Major Asshole were the coders. Lone Starr
-            programmed a tool to painstakingly and manually trace the dancing
-            silhouettes frame by frame.
+            The idea came from Major Asshole, who wanted to turn animations on
+            videotape into 2D vector figures. Lone Starr spent five months
+            writing a tool for it, and the Wikipedia article on the group
+            describes it as a genlock overlay
+            tool.<sup><a id="sota-01-footnote-03-origin-08" href="#sota-01-footnote-03">[3]</a></sup>
+            A genlock<sup><a id="sota-01-footnote-01-origin-02" href="#sota-01-footnote-02">[2]</a></sup>
+            lets the Amiga lay its own picture over a video signal. It was
+            normally used to put titles over home videos. Here the video ran in
+            the background, and the computer's image lay on top of it.
           </p>
 
           <img src="img/raw-sota-mo.webp"
-            alt="Screenshots of the R.A.W. diskmag that describes the creation of the demo" class="img-fluid my-4" />
+            alt="Screenshots of the R.A.W. diskmag article on the making of the demo" class="img-fluid my-4" />
           <p class="text-center">
-            The article in R.A.W. diskmag with the "making of" the demo.
+            <em>The article in R.A.W. on the making of the demo.</em>
           </p>
 
           <p>
-            The Amiga could display the video footage. This was not an actual
-            import in the sense that we would understand it today. The footage
-            would only be displayed in the background on the Amiga's screen
-            using the machine's Genlock feature
-            <sup><a id="sota-01-footnote-01-origin-02" href="#sota-01-footnote-02">[2]</a></sup>. Normally this could be
-            used for titling videos by superimposing
-            the computer's image over video footage and then recording that on
-            a separate tape.
+            For the dances themselves, the group filmed two girls they knew,
+            both of whom danced in disco competitions. On December 11, 1992,
+            Major Asshole brought his camcorder to Lone Starr's place, and they
+            shot the dance sequences, in about an hour by the dancer's own
+            account. The party began
+            sixteen days later.
           </p>
 
           <p>
-            This time, Major Asshole used the footage to trace the outlines of
-            the dancer as vector paths. This was slow and laborious. Yet once
-            the clips had been traced, Major Lone Starr and Asshole could fill
-            the outlines with any color they wanted. They could scale the
-            vector images, rotate them and flip them. This process of tracing
-            the outlines of a figure on video or film is called
-            <a href="https://en.m.wikipedia.org/wiki/Rotoscoping" target="_blank" rel="noopener">rotoscoping</a>.
+            Major Asshole then traced the outlines of the dancers on top of the
+            footage, frame by frame, as vector paths. It was slow and
+            laborious work. Once a clip was traced, though, the outlines could
+            be filled with any color, scaled, rotated and flipped. Tracing
+            figures from film or video like this is called
+            <a href="https://en.wikipedia.org/wiki/Rotoscoping" target="_blank" rel="noopener">rotoscoping</a>.
+            Not all the dancing came from their own camcorder: Wikipedia adds
+            that they also traced dance scenes from music videos shown on MTV
+            and the dancers from the title sequence of the James Bond film
+            <em>Licence to Kill</em>.<sup><a id="sota-01-footnote-03-origin-09"
+                href="#sota-01-footnote-03">[3]</a></sup>
           </p>
 
           <p>
-            Travolta composed and coded the spectacular music of the demo.
-            It's pulsating beats were very on point for the early 1990s, often
-            compared by other with the industrial techno music popular in
-            Germany. Tmb Design provided the spot illustrations and incidental
-            graphics.
+            Travolta composed the music. He has named MTV's dance program
+            <em>Party Zone</em>, 808 State, Orbital, Snap! and The Future Sound
+            of London among his influences, and the track was inspired by the "hoover"
+            synthesizer sound in L.A. Style's hit "James Brown Is Dead". TMB
+            Designs drew the illustrations and the incidental
+            graphics.<sup><a id="sota-01-footnote-03-origin-10" href="#sota-01-footnote-03">[3]</a></sup>
           </p>
 
           <p>
-            Here is an excerpt from Spaceballs' R.A.W. diskmag describing the
-            "making of" the demo:
+            Here is Lone Starr's own account of the making of the demo, from
+            R.A.W.:
           </p>
 
           <blockquote class="alert alert-light">
@@ -741,11 +729,10 @@
           </blockquote>
 
           <p>
-            Beyond their own coverage of the demo's creation, members of
-            Spaceballs were even interviewed by the "It's Art" magazine from
-            the US about their motications and process. Unfortunately, this
-            was a printed niche periodical with a low circulation and I could
-            not find it anywhere. The only excerpts remain in a
+            Members of Spaceballs were also interviewed about their motives and
+            methods by the magazine <em>It's Art</em>. It was a printed niche
+            publication with a small circulation, and I have not been able to
+            find the issue. The only excerpt I know of survives in a
             <a href="https://web.archive.org/web/20071126064744/http://itsartmag.com/Video/StateoftheArt-EN.html">preview
               of the issue on the Web Archive</a>:
           </p>
@@ -761,27 +748,25 @@
           </blockquote>
 
           <p>
-            The demogroup's own website can still be found on the web at
+            The group's own website is still online at
             <a href="https://spaceballs.untergrund.net/" target="_blank"
-              rel="noopener">https://spaceballs.untergrund.net/</a>. By the looks of things, the contents has not been
-            updated since
-            the early 2000s. Spaceballs provide a short history of their team
-            and their work here:
+              rel="noopener">https://spaceballs.untergrund.net/</a>. Judging by its
+            look, it has not been updated since the early 2000s. It has a short
+            history of the group and its work:
             <a href="https://spaceballs.untergrund.net/history.html">https://spaceballs.untergrund.net/history.html</a>
           </p>
 
-          <img src="img/spaceballs-website.webp" alt="Spaceballs Website" class="img-fluid my-4 rounded" />
+          <img src="img/spaceballs-website.webp" alt="The Spaceballs website" class="img-fluid my-4 rounded" />
           <p class="text-center">
-            The Spaceballs site is still available on the web.
+            <em>The Spaceballs website is still online.</em>
           </p>
 
           <p>
-            We can also still find an interview with one of the dancers
-            Jannicke on the website, an excerpt from Spaceball's R.A.W.
-            diskmag. Here are some excerpts from the
+            The site also keeps an interview with Jannicke, one of the dancers,
+            from Spaceballs' diskmag. Here are some excerpts from the
             <a href="http://spaceballs.untergrund.net/dancer.html" target="_blank" rel="noopener">interview in R.A.W.
               #5</a>
-            (May 1993):
+            (April 1993):
           </p>
 
           <blockquote class="alert alert-light">
@@ -814,11 +799,11 @@
           </blockquote>
 
           <img src="img/raw-sota-dancer.webp"
-            alt="An introduction of the dancer whose footage was used in the demo, again a screenshot from the R.A.W. diskmag"
+            alt="A profile of the dancer whose footage was used in the demo, a screenshot from the R.A.W. diskmag"
             class="img-fluid my-4 rounded" />
 
           <p class="text-center">
-            A profile of the dance featured in the demo.<br />(Source:
+            <em>A profile of the dancer in the demo.</em><br />(Source:
             screenshot from R.A.W. #5)
           </p>
 
@@ -826,26 +811,53 @@
             Changing the State of the Demo Art
           </h2>
           <p>
-            With "State of the Art", Spaceballs pushed the boundaries of what
-            was possible in demo programming on the Amiga. Their work showed
-            other demosceners what could be achieved with planning,
-            inspiration and hard work. It influenced other demoscene groups
-            and individuals and inspired new techniques and styles.
+            Before <em>State of the Art</em>, most demos competed on code: more
+            objects, more colors, faster routines than the last group managed.
+            Spaceballs made a demo that anyone with an Amiga could enjoy, not
+            only the coders, which is exactly how Lone Starr defended it in
+            R.A.W. Its critics called it an animation player. Hannibal, who lost
+            to it, said the same thing as its defenders more than twenty years later: it
+            "expanded what a demo could be."
           </p>
           <p>
-            Beyond its technical prowess, this demo proved in 1992 that the
+            The idea of turning filmed dancers into vectors came back in
+            <em>9 Fingers</em>, traveled into a commercial game, and has been
+            borrowed and remade ever since. In 1992, this demo showed that the
             good stuff was no longer locked away in the future!
           </p>
+
+          <div class="card shadow-sm my-5 mx-auto" style="max-width: 36rem">
+            <a href="https://marincomics.com/moving-through-light.html">
+              <img src="https://marincomics.com/img/moving-through-light/moving-through-light-tn.webp"
+                alt="Moving Through Light, a novel by Marin Balabanov" class="card-img-top img-fluid" loading="lazy" />
+            </a>
+            <div class="card-body bg-light">
+              <h3 class="card-text h4">
+                <a href="https://marincomics.com/moving-through-light.html"
+                  class="text-decoration-none">Moving Through Light</a>
+              </h3>
+              <p class="card-text">
+                My novel <em>Moving Through Light</em> was partly inspired by
+                <em>State of the Art</em>. At its center is a fictional Amiga
+                demo from 1993 that was made, much like Spaceballs' demo, from
+                video footage of a dancer, except that nobody knows who the
+                dancer was. Rahel Rift, a pixel artist from Linz, sets out to
+                find the mysterious group behind it.
+              </p>
+              <a class="btn btn-sm btn-outline-primary"
+                href="https://marincomics.com/moving-through-light.html">About the novel</a>
+            </div>
+          </div>
 
           <hr class="my-5" />
         </article>
 
         <section id="sota-footnotes-01-footnotes">
-          <h3 class="mt-5" class="mt-5">Footnotes</h3>
+          <h3 class="mt-5">Footnotes</h3>
 
           <p id="sota-01-footnote-01">
-            <sup>[1]</sup> Botz, Daniel: "Kunst, Code und Maschine: Die
-            Ästhetik der Computer-Demoszene", Bielefeld, 2011, Transcript
+            <sup>[1]</sup> Botz, Daniel: <em>Kunst, Code und Maschine: Die
+            Ästhetik der Computer-Demoszene</em>, Bielefeld, 2011, transcript
             Verlag. The original text in German is:<br /><em>"Die Szene unterhält bereits seit ihren frühen Tagen eigene
               Publikationsmedien wie "Diskmags", abgekürzt für "Disk
               Magazines", auch genannt Scene Mags oder Diskzines. In diesen
@@ -865,14 +877,36 @@
 
           <p id="sota-01-footnote-02">
             <sup>[2]</sup> <strong>Genlock</strong> is short for "generator
-            locking," a technique used in video production and broadcasting to
-            synchronize the Amiga with multiple video sources, such as cameras
-            or video recorders, with a common reference signal. The genlock
-            signal, also known as a reference signal or sync signal, is used
-            to ensure that all video sources are synchronized to the same
-            frame rate, phase, and color timing. <br /><a href="#sota-01-footnote-01-origin-02"
+            locking." A genlock synchronizes the computer's video output with
+            an external video signal, such as a camcorder or a video recorder,
+            so that the computer's graphics can be laid over the video picture.
+            On the Amiga it was widely used to add titles and graphics to video
+            recordings. <br /><a href="#sota-01-footnote-01-origin-02"
               class="btn btn-outline-secondary btn-sm">
               &raquo; Back to [2]</a>
+          </p>
+
+          <p id="sota-01-footnote-03">
+            <sup>[3]</sup> "Spaceballs (demogroup)," <em>Wikipedia</em>,
+            <a href="https://en.wikipedia.org/wiki/Spaceballs_(demogroup)" target="_blank"
+              rel="noopener">https://en.wikipedia.org/wiki/Spaceballs_(demogroup)</a>,
+            consulted December 5, 2026. The article draws on Christophe
+            Boucourt, <em>Demoscene: The Amiga Years, Volume 1 (1984–1993)</em>
+            (Éditions 64K, 2021), on interviews in R.A.W. and other diskmags, and
+            on video interviews with members of the group. The dates of the
+            competitions and the credits are also on
+            <a href="https://demozoo.org/productions/2/" target="_blank" rel="noopener">Demozoo</a>.
+            <br /><a href="#sota-01-footnote-03-origin-01" class="btn btn-outline-secondary btn-sm">
+              &raquo; Back to [3]</a>
+          </p>
+
+          <p id="sota-01-footnote-04">
+            <sup>[4]</sup> "State Of The Art Ansi" by Pulpe and Saturne, 5th
+            at Volcanic 1997, February 1997, on
+            <a href="https://www.pouet.net/search.php?what=state+of+the+art&type=prod" target="_blank"
+              rel="noopener">pouet.net</a>, consulted December 5, 2026.
+            <br /><a href="#sota-01-footnote-04-origin-01" class="btn btn-outline-secondary btn-sm">
+              &raquo; Back to [4]</a>
           </p>
         </section>
       </main>
@@ -889,7 +923,7 @@
               <a href="#00-sota">Demo Profile</a>
             </li>
             <li>
-              <a href="#01-sota">Analysing the Audio-Visual Art</a>
+              <a href="#01-sota">Analyzing the Audio-Visual Art</a>
             </li>
             <li>
               <a href="#02-sota">Reviews by Demosceners and Competitors</a>
