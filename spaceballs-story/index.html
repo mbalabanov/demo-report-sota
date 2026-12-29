@@ -74,6 +74,7 @@ canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; 
 .steps { position: absolute; left: 120px; right: 120px; top: 262px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 .steps img { width: 100%; height: 390px; object-fit: cover; image-rendering: pixelated; }
 .steps img.smooth { image-rendering: auto; }
+.steps .pic { position: absolute; left: 0; top: 346px; height: 44px; padding: 10px 16px 0; background: var(--ink); color: var(--ice); font-size: 25px; line-height: 1; white-space: nowrap; }
 .steps p { margin-top: 28px; font-size: 40px; line-height: 1.2; }
 
 .rows { list-style: none; padding: 0; position: absolute; left: 120px; right: 120px; top: 400px; }
@@ -172,7 +173,7 @@ canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; 
 <section class="yellow" id="the-dancers">
   <div class="pad"><h2>Filmed. Traced. Filled.</h2></div>
   <div class="steps">
-    <div><img class="smooth" src="img/footage.webp" alt="Video footage of two young women dancing in front of a white background"><p>A camcorder, two dancers, and about an hour on December 11, 1992.</p></div>
+    <div style="position:relative"><img class="smooth" src="img/footage.webp" alt="Video footage of two young women dancing in front of a white background, Jannicke on the right"><span class="pic">Footage for 9 Fingers (1993). Right: Jannicke</span><p>A camcorder, two dancers, and about an hour on December 11, 1992.</p></div>
     <div><img src="img/outline.webp" alt="The outline of a dancer as a thin black line" style="object-position:70% 50%"><p>Every outline traced by hand on top of the videotape, frame by frame.</p></div>
     <div><img src="img/cyan.webp" alt="A solid black silhouette of a dancer in a lunge" style="object-position:0 40%"><p>The Amiga fills the shapes with color, live and in time with the music.</p></div>
   </div>

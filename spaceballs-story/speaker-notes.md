@@ -8,7 +8,7 @@ Keys: arrow keys or space to move, F for full screen, Escape or "Close the video
 2. **A music video on one floppy disk.** What a demo is, for those who do not know. The whole thing, music included, fits on 880 KB.
 3. **Watch it first.** The full demo is a little over four minutes; one minute is enough to get the idea. Warn the room about the flashing patterns before you start. Without a connection, talk over the pictures.
 4. **Four Norwegian teenagers win The Party.** Lone Starr was sixteen or seventeen. The name comes from the Mel Brooks film, and so do most of the handles.
-5. **Filmed. Traced. Filled.** Lone Starr spent five months on the tool, a few hours a week. The filming took an hour. Then Major Asshole traced the dancers, frame by frame.
+5. **Filmed. Traced. Filled.** Lone Starr spent five months on the tool, a few hours a week. The filming took an hour. Then Major Asshole traced the dancers, frame by frame. The picture on the left is from the footage for the follow-up, 9 Fingers, with Jannicke on the right.
 6. **The dancer got her own page.** Introduce Jannicke here, and nothing more yet. The page is from R.A.W. #5. Readers could write to her through the group.
 7. **The rival.** Hannibal's 3D Demo II came second. Read the quote aloud; it says why the demo matters better than any summary.
 8. **From a floppy disk to MTV.** The demo reached people who had never heard of the demoscene. The quote is Lone Starr's own defense of it in R.A.W.
